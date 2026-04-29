@@ -1,3 +1,4 @@
+"mongodb atlas/"
+backend/.env
 node_modules/
-.env
 .DS_Store
